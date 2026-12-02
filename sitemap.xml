@@ -1,25 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://aishamudasar.github.io/Pims-School/</loc>
-    </url>
-
-    <url>
-        <loc>https://aishamudasar.github.io/Pims-School/admission.html</loc>
-    </url>
-
-    <url>
-        <loc>https://aishamudasar.github.io/Pims-School/campus.html</loc>
-    </url>
-
-    <url>
-        <loc>https://aishamudasar.github.io/Pims-School/contact.html</loc>
-    </url>
-
-    <url>
-        <loc>https://aishamudasar.github.io/Pims-School/results.html</loc>
-    </url>
-
-    <url>
-        <loc>https://aishamudasar.github.io/Pims-School/toppers.html</loc>
-    </url>
+  <url>
+    <loc>https://aishamudasar.github.io/Pims-School/</loc>
+  </url>
+  <url>
+    <loc>https://aishamudasar.github.io/Pims-School/admission.html</loc>
+  </url>
+  <url>
+    <loc>https://aishamudasar.github.io/Pims-School/campus.html</loc>
+  </url>
+  <url>
+    <loc>https://aishamudasar.github.io/Pims-School/contact.html</loc>
+  </url>
+  <url>
+    <loc>https://aishamudasar.github.io/Pims-School/results.html</loc>
+  </url>
+  <url>
+    <loc>https://aishamudasar.github.io/Pims-School/toppers.html</loc>
+  </url>
 </urlset>
